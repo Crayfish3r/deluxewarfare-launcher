@@ -1,8 +1,8 @@
 {
-  "version": "3.0.1",
-  "url": "https://github.com/Crayfish3r/deluxewarfare-launcher/releases/download/launcher-3.0.1/DeluxeWarfareLauncher-Setup-3.0.1.exe",
-  "sha256": "6f8919f6f9067f20a8a5fdf8d47a43d1f627734230c6b43867b48831db7c108c",
-  "size": 50642342,
+  "version": "3.0.2",
+  "url": "https://github.com/Crayfish3r/deluxewarfare-launcher/releases/download/launcher-3.0.2/DeluxeWarfareLauncher-Setup-3.0.2.exe",
+  "sha256": "200afe6f1d7561b1afffb98024507ef509d8f2f3cf425ec8b503322f1b32c21e",
+  "size": 50219408,
   "mandatory": true,
-  "notes": "Discord или Telegram для верификации; улучшенный интерфейс; запуск без Ely.by при недоступности скин-системы."
+  "notes": "Исправлена загрузка скинов Ely.by. Обновлён фон, магазин временно отключён."
 }
